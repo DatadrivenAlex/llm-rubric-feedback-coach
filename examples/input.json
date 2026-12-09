@@ -1,0 +1,14 @@
+{
+  "question": "Why do plants need sunlight?",
+  "answer": "Plants use sunlight to make sugars.",
+  "criteria": [
+    {
+      "id": "A",
+      "text": "Identifies sunlight as used by plants"
+    },
+    {
+      "id": "B",
+      "text": "Mentions making sugars"
+    }
+  ]
+}

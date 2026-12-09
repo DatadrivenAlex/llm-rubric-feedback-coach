@@ -1,0 +1,15 @@
+{
+  "criteria": [
+    {
+      "id": "A",
+      "met": true,
+      "quote": "sunlight"
+    },
+    {
+      "id": "B",
+      "met": true,
+      "quote": "make sugars"
+    }
+  ],
+  "next_step": "Try explaining where the carbon for the sugars comes from."
+}

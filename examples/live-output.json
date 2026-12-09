@@ -1,0 +1,15 @@
+{
+  "criteria": [
+    {
+      "id": "A",
+      "met": true,
+      "quote": "Plants use sunlight to make sugars."
+    },
+    {
+      "id": "B",
+      "met": true,
+      "quote": "Plants use sunlight to make sugars."
+    }
+  ],
+  "next_step": "Continue to explain the role of sunlight in photosynthesis."
+}
